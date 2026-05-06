@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Gerador de Senhas</title>
+</head>
+<body class="corpo">
+    <div class="itens">
+        <h1 class="titulo">Senha</h1>
+        <p class="p">Digite o número de caracteres desejado:</p>
+        <input class="input" type="text" id="length" min="6" max="16" placeholder="Digite um número entre 6 e 16">
+        <input class="input2" type="text" id="result" readonly placeholder="Sua senha aparecerá aqui">
+        <p id="erro" style="color: red;"></p>
+        <button class="botao" onclick="generatePassword()">Criar Senha</button>
+    </div>
+    <script src="generator.js"></script>
+</body>
+</html>
